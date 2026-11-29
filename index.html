@@ -13,7 +13,7 @@
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Проект Ремонт</a>
-      <button class="menu" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Меню <span aria-hidden="true">☰</span></button>
+      <button class="menu" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Меню <span class="menu-icon" aria-hidden="true"></span></button>
       <nav id="site-nav" aria-label="Основная навигация">
         <a href="#services">Услуги</a><a href="#works">Примеры</a><a href="#steps">Этапы</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
       </nav>
@@ -23,7 +23,7 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Учебный демонстрационный проект</p>
-        <h1 id="hero-title">Ремонт квартир<br>под ключ</h1>
+        <h1 id="hero-title">Ремонт квартир <span>под ключ</span></h1>
         <p class="lead">От обновления отделки до капитального ремонта. Посмотрите, какие работы входят в каждый вариант и как организован процесс.</p>
         <a class="button" href="#services">Посмотреть услуги <span aria-hidden="true">↓</span></a>
       </div>
@@ -57,9 +57,9 @@
     <section id="services" class="section wrap" tabindex="-1" aria-labelledby="services-title">
       <h2 id="services-title">Виды ремонта</h2>
       <div class="cards">
-        <article class="service"><span class="service-icon icon-0" aria-hidden="true"></span><h3>Косметический ремонт</h3><p>Когда хочется освежить квартиру. Обновляем стены и потолки, меняем напольное покрытие и плинтусы.</p></article>
-        <article class="service"><span class="service-icon icon-1" aria-hidden="true"></span><h3>Капитальный ремонт</h3><p>Для квартиры, где нужно обновить больше, чем отделку. В смету могут входить демонтаж, замена проводки и подготовка поверхностей.</p></article>
-        <article class="service"><span class="service-icon icon-2" aria-hidden="true"></span><h3>Ремонт по дизайн-проекту</h3><p>Работы по чертежам и ведомости материалов. Заранее сверяем раскладку плитки, точки освещения и размеры встроенной мебели.</p></article>
+        <article class="service"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v7H4zM17 7h3v6h-8v3m0 0v5"/></svg></span><h3>Косметический ремонт</h3><p>Когда хочется освежить квартиру. Обновляем стены и потолки, меняем напольное покрытие и плинтусы.</p></article>
+        <article class="service"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 10h18M3 15h18M9 5v5m6 0v5m-6 0v4"/></svg></span><h3>Капитальный ремонт</h3><p>Для квартиры, где нужно обновить больше, чем отделку. В смету могут входить демонтаж, замена проводки и подготовка поверхностей.</p></article>
+        <article class="service"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 11h8V4m0 7v9m0-5h8"/><path d="M7 15v2m8-10h2"/></svg></span><h3>Ремонт по дизайн-проекту</h3><p>Работы по чертежам и ведомости материалов. Заранее сверяем раскладку плитки, точки освещения и размеры встроенной мебели.</p></article>
       </div>
     </section>
     <section class="benefits" aria-labelledby="benefits-title">
@@ -160,7 +160,7 @@
     <section id="steps" class="steps" tabindex="-1" aria-labelledby="steps-title">
       <div class="wrap section">
         <h2 id="steps-title">Как проходит ремонт</h2>
-        <ol class="timeline">
+        <ol class="timeline" role="list">
           <li><h3>Обсуждение</h3><p>Уточняем, что нужно изменить и какие работы важнее всего.</p></li>
           <li><h3>Замер</h3><p>Измеряем помещения и оцениваем состояние поверхностей и коммуникаций.</p></li>
           <li><h3>Смета и график</h3><p>Согласуем список работ, материалы и порядок выполнения.</p></li>
